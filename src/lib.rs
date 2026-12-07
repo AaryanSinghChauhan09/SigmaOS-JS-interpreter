@@ -18,7 +18,7 @@ impl JsInterpreterHost {
         } else if let Ok(n) = trimmed.parse::<i64>() {
             JsValue::Number(n)
         } else if trimmed.starts_with('"') && trimmed.ends_with('"') && trimmed.len() >= 2 {
-            JsValue::String(trimmed[1..trimmed.len()-1].to_string())
+            JsValue::String(trimmed[1..trimmed.len() - 1].to_string())
         } else {
             JsValue::Undefined
         }
