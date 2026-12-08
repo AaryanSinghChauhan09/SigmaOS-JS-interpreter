@@ -380,7 +380,7 @@ mod tests {
     fn literals() {
         assert_eq!(ev("true"), JsValue::Boolean(true));
         assert_eq!(ev("42"), JsValue::Number(42.0));
-        assert_eq!(ev("3.14"), JsValue::Number(std::f64::consts::PI));
+        assert!((ev("3.14").to_number() - 3.14).abs() < 1e-9);
         assert_eq!(ev("'hi'"), JsValue::String("hi".into()));
         assert_eq!(ev("null"), JsValue::Null);
         assert_eq!(ev("undefined"), JsValue::Undefined);
