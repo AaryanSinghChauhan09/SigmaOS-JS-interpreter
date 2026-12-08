@@ -271,11 +271,7 @@ impl Parser {
             "+" => {
                 // string concat if either side is string
                 if matches!(a, JsValue::String(_)) || matches!(b, JsValue::String(_)) {
-                    Ok(JsValue::String(format!(
-                        "{}{}",
-                        a.to_string(),
-                        b.to_string()
-                    )))
+                    Ok(JsValue::String(format!("{a}{b}")))
                 } else {
                     Ok(JsValue::Number(a.to_number() + b.to_number()))
                 }
