@@ -8,16 +8,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-JS-interpreter
 - **Description:** Embedded JS interpreter (cjs/mullion)
-- **Implementation:** Rust crate — 1 source file(s), ~42 LOC
+- **Implementation:** Rust crate — 1 source file(s), ~425 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (26 minutes ago)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** test: non-PI float literal (12 hours ago)
+- **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-JS-interpreter.git
-- **Unpushed commits:** 1
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
