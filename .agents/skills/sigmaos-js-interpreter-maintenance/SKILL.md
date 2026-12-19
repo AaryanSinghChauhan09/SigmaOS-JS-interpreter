@@ -1,6 +1,6 @@
 ---
 name: sigmaos-js-interpreter-maintenance
-description: Maintain SigmaOS-JS-interpreter (system): Embedded JS interpreter (cjs/mullion)
+description: "Maintain SigmaOS-JS-interpreter (system): Embedded JS interpreter (cjs/mullion)"
 ---
 
 # SigmaOS-JS-interpreter Maintenance & Parity Skill
