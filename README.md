@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~481 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-nodejs`
+
+Thin scaffold/placeholder consolidated into SigmaOS-nodejs (working implementation); repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
