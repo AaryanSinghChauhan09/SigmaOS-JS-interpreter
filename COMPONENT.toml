@@ -2,6 +2,7 @@
 name = "SigmaOS-JS-interpreter"
 tier = 2
 description = "Embedded JS interpreter (cjs/mullion)"
+language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['js-interpreter-host', 'cjs-bindings', 'desktop-script-eval']
 upstream_inspirations = ['https://github.com/linuxmint/cjs']
